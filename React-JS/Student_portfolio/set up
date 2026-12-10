@@ -1,4 +1,0 @@
-npm create vite@latest student-portfolio
-cd student-portfolio
-npm install
-npm run dev
