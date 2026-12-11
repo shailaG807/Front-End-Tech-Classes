@@ -1,0 +1,9 @@
+DAY 1 – Project setup and MySQL connectivity
+
+ Get React and Django running and successfully connect Django with MySQL.
+ Step 1. Create the project folder
+ 
+Open the terminal using:
+
+Ctrl + ~
+ 
